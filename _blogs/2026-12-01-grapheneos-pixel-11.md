@@ -5,7 +5,7 @@ permalink: /blog/grapheneos-pixel-11/
 date: 2026-12-01 10:00:00 +0330
 author: "محمدرضا رازیان"
 category: "امنیت سیستم‌عامل"
-image: "/assets/images/grapheneos-pixel-11-60-80k.webp"
+image: "/assets/images/grapheneos-pixel-11-1280w.webp"
 read_time: "۸ دقیقه"
 summary: "از امضای دیجیتال مقاوم در برابر رایانش کوانتومی تا Memory Tagging؛ بررسی فنی دلایل تاخیر انتشار GrapheneOS برای Google Pixel 11 و چالش‌های MTE و Post-Quantum Secure Boot."
 ---
