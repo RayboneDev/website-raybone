@@ -3,12 +3,12 @@ layout: default
 ---
 
 <main class="container mx-auto px-6 py-16 max-w-3xl">
-    
+
     <!-- 1. The Title -->
     <h1 class="text-4xl md:text-5xl font-extrabold text-zinc-900 dark:text-white mb-6 leading-tight">
         {{ page.title }}
     </h1>
-    
+
     <!-- Meta Info (Category and Reading Time from your markdown file) -->
     <div class="flex items-center gap-4 text-sm font-medium text-zinc-500 dark:text-zinc-400 mb-10">
         <span class="bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 px-3 py-1 rounded-full">
@@ -16,7 +16,10 @@ layout: default
         </span>
         {% if page.reading_time %}
         <span class="flex items-center gap-1">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
             زمان مطالعه: {{ page.reading_time }} دقیقه
         </span>
         {% endif %}
@@ -25,14 +28,83 @@ layout: default
     <!-- 2. The Image (1:1 Aspect Ratio) -->
     <!-- Max-width is used here so the square image doesn't take up the entire screen height on desktops -->
     <div class="w-full max-w-xl mx-auto mb-12">
-        <img src="{{ page.image | default: '/assets/images/ios-aosp.webp' | relative_url }}" 
-             alt="{{ page.title }}" 
-             class="w-full aspect-square object-cover rounded-3xl shadow-sm border border-zinc-100 dark:border-zinc-800" />
+        <img src="{{ page.image | default: '/assets/images/ios-aosp.webp' | relative_url }}" alt="{{ page.title }}"
+            class="w-full aspect-square object-cover rounded-3xl shadow-sm border border-zinc-100 dark:border-zinc-800" />
     </div>
 
     <!-- 3. The Text -->
-    <article class="prose prose-lg md:prose-xl dark:prose-invert prose-indigo w-full max-w-none text-zinc-800 dark:text-zinc-200 leading-relaxed">
+    <article
+        class="prose prose-lg md:prose-xl dark:prose-invert prose-indigo w-full max-w-none text-zinc-800 dark:text-zinc-200 leading-relaxed">
         {{ content }}
     </article>
 
 </main>
+
+<style>
+    article h2 {
+        font-weight: 800;
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 8px;
+        margin-top: 2.25rem;
+        margin-bottom: 1rem;
+    }
+
+    article h3 {
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-style: dotted;
+        text-underline-offset: 6px;
+        margin-top: 1.75rem;
+        margin-bottom: 0.75rem;
+    }
+
+    article ul {
+        list-style-type: disc;
+        padding-inline-start: 1.5rem;
+    }
+
+    article ol {
+        list-style-type: decimal;
+        padding-inline-start: 1.5rem;
+    }
+
+    article li {
+        margin-top: 0.4rem;
+        margin-bottom: 0.4rem;
+    }
+
+    article ol {
+        list-style-type: persian;
+        padding-inline-start: 2rem;
+    }
+
+    article ol li {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    article ol li::marker {
+        font-weight: 700;
+    }
+
+    figure figcaption {
+        color: #94a3b8;
+    }
+
+    figure figcaption {
+        text-align: center;
+        font-size: 0.8rem;
+        color: #64748b;
+        margin-top: 0.75rem;
+        line-height: 1.6;
+    }
+
+    figure img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+        border-radius: 0.75rem;
+    }
+</style>
